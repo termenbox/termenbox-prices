@@ -421,9 +421,9 @@
  },
  "deepseek-pro": {
   "mode": "chat",
-  "input_cost_per_token": 1.307e-7,
-  "output_cost_per_token": 0.0000044,
-  "cache_read_input_token_cost": 1.3e-7,
+  "input_cost_per_token": 1.3992e-7,
+  "output_cost_per_token": 4.1976000000000005e-7,
+  "cache_read_input_token_cost": 4.452e-9,
   "cache_creation_input_token_cost": 0
  },
  "deepseek-r1-0528": {
@@ -456,9 +456,9 @@
  },
  "deepseek-v3-2": {
   "mode": "chat",
-  "input_cost_per_token": 2.5900000000000003e-7,
-  "output_cost_per_token": 8.000000000000001e-7,
-  "cache_read_input_token_cost": 1.4e-7,
+  "input_cost_per_token": 2.8e-7,
+  "output_cost_per_token": 4.2e-7,
+  "cache_read_input_token_cost": 2.8e-8,
   "cache_creation_input_token_cost": 0
  },
  "deepseek-v3-2-251201": {
@@ -498,9 +498,9 @@
  },
  "deepseek-v4-flash-0731": {
   "mode": "chat",
-  "input_cost_per_token": 4.58e-8,
-  "output_cost_per_token": 2.7e-7,
-  "cache_read_input_token_cost": 3.5e-8,
+  "input_cost_per_token": 6e-8,
+  "output_cost_per_token": 1.8e-7,
+  "cache_read_input_token_cost": 1.5e-8,
   "cache_creation_input_token_cost": 0
  },
  "deepseek-v4-flash-vision-exp": {
@@ -519,16 +519,9 @@
  },
  "deepseek-v4-pro-0813": {
   "mode": "chat",
-  "input_cost_per_token": 1.307e-7,
+  "input_cost_per_token": 1.401e-7,
   "output_cost_per_token": 0.0000044,
-  "cache_read_input_token_cost": 1.3e-7,
-  "cache_creation_input_token_cost": 0
- },
- "devstral-2512": {
-  "mode": "chat",
-  "input_cost_per_token": 4.0000000000000003e-7,
-  "output_cost_per_token": 0.000002,
-  "cache_read_input_token_cost": 4e-8,
+  "cache_read_input_token_cost": 1.4e-7,
   "cache_creation_input_token_cost": 0
  },
  "dolphin": {
@@ -557,6 +550,13 @@
   "input_cost_per_token": 0.000001,
   "output_cost_per_token": 0.000003,
   "cache_read_input_token_cost": 3e-8,
+  "cache_creation_input_token_cost": 0
+ },
+ "ernie-5-5-flash-preview": {
+  "mode": "chat",
+  "input_cost_per_token": 2.8e-7,
+  "output_cost_per_token": 0.00000113,
+  "cache_read_input_token_cost": 2.8e-8,
   "cache_creation_input_token_cost": 0
  },
  "ernie-light-dt-1-0-intl": {
@@ -968,8 +968,8 @@
  "gemma-3-27b-it": {
   "mode": "chat",
   "input_cost_per_token": 8e-8,
-  "output_cost_per_token": 4.5000000000000003e-7,
-  "cache_read_input_token_cost": 4e-8,
+  "output_cost_per_token": 1.6e-7,
+  "cache_read_input_token_cost": 0,
   "cache_creation_input_token_cost": 0
  },
  "gemma-3-4b-it": {
@@ -981,9 +981,9 @@
  },
  "gemma-4-26b-a4b-it": {
   "mode": "chat",
-  "input_cost_per_token": 6.75e-8,
-  "output_cost_per_token": 2.2500000000000002e-7,
-  "cache_read_input_token_cost": 3.75e-8,
+  "input_cost_per_token": 9e-8,
+  "output_cost_per_token": 2.7e-7,
+  "cache_read_input_token_cost": 4.5e-8,
   "cache_creation_input_token_cost": 0
  },
  "gemma-4-31b-it": {
@@ -1093,8 +1093,8 @@
  },
  "glm-5-3-flash": {
   "mode": "chat",
-  "input_cost_per_token": 1.5e-7,
-  "output_cost_per_token": 5e-7,
+  "input_cost_per_token": 3.56e-8,
+  "output_cost_per_token": 8.150000000000001e-8,
   "cache_read_input_token_cost": 3e-8,
   "cache_creation_input_token_cost": 0
  },
@@ -1179,13 +1179,6 @@
   "mode": "chat",
   "input_cost_per_token": 5e-7,
   "output_cost_per_token": 0.0000015,
-  "cache_read_input_token_cost": 0,
-  "cache_creation_input_token_cost": 0
- },
- "gpt-3-5-turbo-0613": {
-  "mode": "chat",
-  "input_cost_per_token": 0.000001,
-  "output_cost_per_token": 0.000002,
   "cache_read_input_token_cost": 0,
   "cache_creation_input_token_cost": 0
  },
@@ -1786,9 +1779,9 @@
  },
  "gpt-oss-20b": {
   "mode": "chat",
-  "input_cost_per_token": 1.7000000000000001e-7,
-  "output_cost_per_token": 3.6e-7,
-  "cache_read_input_token_cost": 9e-8,
+  "input_cost_per_token": 3e-8,
+  "output_cost_per_token": 1.3e-7,
+  "cache_read_input_token_cost": 3e-8,
   "cache_creation_input_token_cost": 0
  },
  "gpt-oss-safeguard-20b": {
@@ -1912,9 +1905,9 @@
  },
  "hy3": {
   "mode": "chat",
-  "input_cost_per_token": 1.3200000000000002e-7,
-  "output_cost_per_token": 5.280000000000001e-7,
-  "cache_read_input_token_cost": 3.3000000000000004e-8,
+  "input_cost_per_token": 8.25e-8,
+  "output_cost_per_token": 3.3e-7,
+  "cache_read_input_token_cost": 2.0625e-8,
   "cache_creation_input_token_cost": 0
  },
  "hy4": {
@@ -2123,7 +2116,7 @@
  "kimi-k3-1-pro": {
   "mode": "chat",
   "input_cost_per_token": 2.53e-7,
-  "output_cost_per_token": 0.0000088,
+  "output_cost_per_token": 0.0000081,
   "cache_read_input_token_cost": 1.8e-7,
   "cache_creation_input_token_cost": 0
  },
@@ -2185,9 +2178,9 @@
  },
  "lingsante-3-1-air-vl": {
   "mode": "chat",
-  "input_cost_per_token": 6e-8,
-  "output_cost_per_token": 1.8e-7,
-  "cache_read_input_token_cost": 1.2e-8,
+  "input_cost_per_token": 1.2e-7,
+  "output_cost_per_token": 3.6e-7,
+  "cache_read_input_token_cost": 2.4e-8,
   "cache_creation_input_token_cost": 0
  },
  "llama-3-1-70b-instruct": {
@@ -2269,9 +2262,9 @@
  },
  "mimo-v2-6-flash-mopd": {
   "mode": "chat",
-  "input_cost_per_token": 2.5e-7,
-  "output_cost_per_token": 5e-7,
-  "cache_read_input_token_cost": 2.5000000000000002e-8,
+  "input_cost_per_token": 5e-7,
+  "output_cost_per_token": 0.000001,
+  "cache_read_input_token_cost": 5.0000000000000004e-8,
   "cache_creation_input_token_cost": 0
  },
  "mimo-v2-6-pro": {
@@ -2311,9 +2304,9 @@
  },
  "minimax-m3-1-flash": {
   "mode": "chat",
-  "input_cost_per_token": 1.5e-7,
-  "output_cost_per_token": 6e-7,
-  "cache_read_input_token_cost": 1.5e-8,
+  "input_cost_per_token": 7.5e-8,
+  "output_cost_per_token": 3e-7,
+  "cache_read_input_token_cost": 7.5e-9,
   "cache_creation_input_token_cost": 0
  },
  "minimax-m4": {
@@ -2365,20 +2358,6 @@
   "cache_read_input_token_cost": 1.5e-8,
   "cache_creation_input_token_cost": 0
  },
- "mistral-large": {
-  "mode": "chat",
-  "input_cost_per_token": 0.000002,
-  "output_cost_per_token": 0.000006,
-  "cache_read_input_token_cost": 2.0000000000000002e-7,
-  "cache_creation_input_token_cost": 0
- },
- "mistral-large-2407": {
-  "mode": "chat",
-  "input_cost_per_token": 0.000002,
-  "output_cost_per_token": 0.000006,
-  "cache_read_input_token_cost": 2.0000000000000002e-7,
-  "cache_creation_input_token_cost": 0
- },
  "mistral-large-2512": {
   "mode": "chat",
   "input_cost_per_token": 5e-7,
@@ -2407,13 +2386,6 @@
   "cache_read_input_token_cost": 0,
   "cache_creation_input_token_cost": 0
  },
- "mistral-saba": {
-  "mode": "chat",
-  "input_cost_per_token": 2.0000000000000002e-7,
-  "output_cost_per_token": 6e-7,
-  "cache_read_input_token_cost": 2e-8,
-  "cache_creation_input_token_cost": 0
- },
  "mistral-small-24b-instruct-2501": {
   "mode": "chat",
   "input_cost_per_token": 5.0000000000000004e-8,
@@ -2440,13 +2412,6 @@
   "input_cost_per_token": 7.5e-8,
   "output_cost_per_token": 2.0000000000000002e-7,
   "cache_read_input_token_cost": 0,
-  "cache_creation_input_token_cost": 0
- },
- "mixtral-8x22b-instruct": {
-  "mode": "chat",
-  "input_cost_per_token": 0.000002,
-  "output_cost_per_token": 0.000006,
-  "cache_read_input_token_cost": 2.0000000000000002e-7,
   "cache_creation_input_token_cost": 0
  },
  "moonshotai-kimi-k2-5": {
@@ -2893,15 +2858,15 @@
  "qwen3-6-27b": {
   "mode": "chat",
   "input_cost_per_token": 2.5e-7,
-  "output_cost_per_token": 0.000002,
+  "output_cost_per_token": 0.00000243,
   "cache_read_input_token_cost": 2.5000000000000002e-8,
   "cache_creation_input_token_cost": 0
  },
  "qwen3-6-35b-a3b": {
   "mode": "chat",
-  "input_cost_per_token": 1.14e-7,
-  "output_cost_per_token": 8.559999999999999e-7,
-  "cache_read_input_token_cost": 1.03e-7,
+  "input_cost_per_token": 1.11e-7,
+  "output_cost_per_token": 8.349999999999999e-7,
+  "cache_read_input_token_cost": 1.0000000000000001e-7,
   "cache_creation_input_token_cost": 0
  },
  "qwen3-6-flash": {
